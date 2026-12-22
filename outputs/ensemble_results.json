@@ -1,0 +1,10 @@
+{
+  "transformer": "models/distil_v1/best",
+  "w_tfidf": 0.7,
+  "val_macro_f1": 0.5004,
+  "test": {
+    "accuracy": 0.6567,
+    "macro_f1": 0.4896,
+    "weighted_f1": 0.6461
+  }
+}
