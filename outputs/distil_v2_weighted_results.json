@@ -1,0 +1,17 @@
+{
+  "model": "distilbert-base-multilingual-cased",
+  "freeze_embeddings": false,
+  "class_weights": true,
+  "precision": "bf16",
+  "lr": 3e-05,
+  "val": {
+    "accuracy": 0.5508,
+    "macro_f1": 0.4554,
+    "weighted_f1": 0.5864
+  },
+  "test": {
+    "accuracy": 0.5278,
+    "macro_f1": 0.4376,
+    "weighted_f1": 0.5632
+  }
+}
