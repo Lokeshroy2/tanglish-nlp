@@ -1,0 +1,15 @@
+{
+  "model": "google/muril-base-cased",
+  "freeze_embeddings": true,
+  "class_weights": false,
+  "val": {
+    "accuracy": 0.6802,
+    "macro_f1": 0.1619,
+    "weighted_f1": 0.5507
+  },
+  "test": {
+    "accuracy": 0.6589,
+    "macro_f1": 0.1589,
+    "weighted_f1": 0.5235
+  }
+}
