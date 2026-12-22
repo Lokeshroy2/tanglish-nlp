@@ -1,0 +1,17 @@
+{
+  "model": "xlm-roberta-base",
+  "freeze_embeddings": true,
+  "class_weights": false,
+  "precision": "bf16",
+  "lr": 2e-05,
+  "val": {
+    "accuracy": 0.6968,
+    "macro_f1": 0.3886,
+    "weighted_f1": 0.6247
+  },
+  "test": {
+    "accuracy": 0.677,
+    "macro_f1": 0.3928,
+    "weighted_f1": 0.6103
+  }
+}
